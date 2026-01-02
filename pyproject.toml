@@ -1,0 +1,7 @@
+[project]
+name = "sms-bayes-lab"
+version = "0.1.0"
+description = "SMS Spam Classification with Naive Bayes"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = []
